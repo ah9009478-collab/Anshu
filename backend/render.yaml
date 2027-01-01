@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: vyrox-ai-backend
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: "echo 'Zero-dependency Node server — nothing to install'"
+    startCommand: "node server.js"
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: VYROX_ACTIVE_PROVIDER
+        value: openai_compatible
+      - key: PROVIDER_BASE_URL
+        sync: false
+      - key: PROVIDER_API_KEY
+        sync: false
+      - key: PROVIDER_MODEL
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        sync: false
+      - key: VYROX_APP_TOKEN
+        sync: false

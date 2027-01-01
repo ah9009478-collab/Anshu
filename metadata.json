@@ -1,0 +1,6 @@
+{
+  "name": "VYROX AI",
+  "description": "Beyond Ordinary AI — minimal AI assistant with streaming chat, offline history and notes, modular provider adapters, and future VYROX Foundation Model support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
